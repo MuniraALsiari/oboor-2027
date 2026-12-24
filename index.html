@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dcf5f3">
+  <meta name="description" content="هدايا عبور 2027 — كل شكر وفكرة وأمنية تتحول إلى صندوق هدية يبني عامنا الجديد.">
+  <title>هدايا عبور 2027 | نبنيها بهداياكم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="sky-decor" aria-hidden="true">
+    <span class="sky-aura"></span><span class="cloud cloud-one"></span><span class="cloud cloud-two"></span>
+    <span class="sparkle sparkle-a">✦</span><span class="sparkle sparkle-b">✧</span><span class="sparkle sparkle-c">✦</span>
+    <span class="hill hill-back"></span><span class="hill hill-front"></span>
+  </div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="header-spacer" aria-hidden="true"></div>
+      <a class="brand" href="#main" aria-label="العودة إلى الصفحة الرئيسية">
+        <img src="assets/oboor-logo.png" alt="شعار عبور — رعاية وتأهيل — Rehabilitation & Care" width="503" height="327">
+      </a>
+      <nav class="header-actions" aria-label="إعدادات الموقع">
+        <button class="header-round" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+        <button class="header-round help-btn" id="aboutBtn" type="button" data-i18n-aria="aboutAria" aria-label="عن المبادرة">؟</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="intro" aria-labelledby="mainTitle">
+        <p class="eyebrow"><span class="eyebrow-icon">✧</span> <span data-i18n="eyebrow">بسم الله ربّ البدايات</span> <span class="eyebrow-icon">✧</span></p>
+        <h1 id="mainTitle" data-i18n="title">نبني <span class="year">2027</span> بهداياكم</h1>
+        <p class="intro-copy" data-i18n="intro">إلى عائلة عبور الغالية، كل كلمة شكر، وكل فكرة، وكل أمنية منكم تتحول إلى هدية تُكمل عامنا الجديد.</p>
+        <div class="intro-pills" aria-label="أنواع الهدايا">
+          <span class="pill pill-thanks"><span>♡</span> <span data-i18n="thanks">شكر</span></span>
+          <span class="pill pill-idea"><span>✦</span> <span data-i18n="idea">فكرة</span></span>
+          <span class="pill pill-wish"><span>★</span> <span data-i18n="wish">أمنية</span></span>
+        </div>
+      </section>
+
+      <section class="year-stage" aria-label="صناديق الهدايا التي تبني الرقم 2027" data-i18n-aria="yearStage">
+        <span class="stage-star stage-star-one" aria-hidden="true">✦</span>
+        <span class="stage-star stage-star-two" aria-hidden="true">✧</span>
+        <div class="stage-label"><span class="label-star">✦</span> <span data-i18n="stageLabel">كل هدية تترك أثرًا</span></div>
+        <div class="construction" dir="ltr">
+          <div class="number-floor number-floor-top">
+            <div class="digit-grid" id="digit-top-2" aria-label="الرقم 2"></div>
+            <div class="digit-grid" id="digit-top-0" aria-label="الرقم 0"></div>
+          </div>
+          <div class="shelf" aria-hidden="true"><span></span></div>
+          <div class="number-floor number-floor-bottom">
+            <div class="shelf-pillar pillar-left" aria-hidden="true"></div>
+            <div class="digit-grid" id="digit-bottom-2" aria-label="الرقم 2"></div>
+            <div class="digit-grid" id="digit-bottom-7" aria-label="الرقم 7"></div>
+            <div class="shelf-pillar pillar-right" aria-hidden="true"></div>
+          </div>
+          <div class="base-illustration" aria-hidden="true">
+            <div class="toy-gift mini-peach"><span></span></div>
+            <div class="toy-gift mini-blue"><span></span></div>
+            <div class="toy-gift mini-gold"><span></span></div>
+            <div class="toy-gift mini-mint"><span></span></div>
+            <div class="toy-gift mini-grey"><span></span></div>
+          </div>
+        </div>
+        <p class="stage-tip" data-i18n="stageTip">اضغطوا على أي صندوق ملوّن لقراءة رسالته، أو على صندوق فارغ لإضافة هديتكم.</p>
+      </section>
+
+      <section class="bottom-area" aria-label="التفاعل مع المبادرة">
+        <div class="progress-card" role="status" aria-live="polite">
+          <div class="progress-line"><span class="progress-icon" aria-hidden="true">🎁</span> <strong id="progressText">0 من 41 هدية</strong></div>
+          <div class="progress-track" role="progressbar" id="progressBar" aria-label="تقدم بناء عام 2027" aria-valuemin="0" aria-valuemax="41" aria-valuenow="0"><div id="progressFill"></div></div>
+          <span class="progress-note" id="progressNote" data-i18n="progressNote">هدايا صغيرة... وأثر كبير</span>
+        </div>
+        <div class="action-buttons">
+          <button class="button button-primary" id="sendBtn" type="button"><span class="button-icon">✉</span> <span data-i18n="sendGift">أرسل هديتك</span></button>
+          <button class="button button-white" id="allBtn" type="button"><span class="button-icon">▤</span> <span data-i18n="allMessages">كل الرسائل</span></button>
+        </div>
+        <div class="secondary-actions">
+          <button class="text-button" type="button" id="shareBtn"><span>↗</span> <span data-i18n="share">شارك المبادرة</span></button>
+          <span class="separator-dot">•</span>
+          <span class="local-only" id="demoNotice" data-i18n="demo">نسخة تجريبية — الهدايا محفوظة على جهازك فقط</span>
+          <span class="production-only" id="liveNotice" data-i18n="live">الرسائل تُعرض بعد اعتمادها من المركز</span>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span data-i18n="footer">عبور – رعاية وتأهيل | معًا نعبر نحو عام أجمل</span><span class="footer-flower"> ✿</span>
+    </footer>
+  </div>
+
+  <!-- Modal: Send gift -->
+  <div class="modal-backdrop" id="sendModal" hidden>
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="sendTitle">
+      <button type="button" class="modal-close" data-close aria-label="إغلاق">×</button>
+      <div class="modal-overline">🎁 <span data-i18n="sendOverline">هدية جديدة</span></div>
+      <h2 id="sendTitle" data-i18n="sendTitle">غلّف هديتك لعام 2027</h2>
+      <p class="dialog-intro" data-i18n="sendIntro">اختاري نوع الرسالة ولون الصندوق، واكتبي كلماتك لعائلة عبور.</p>
+      <form id="giftForm" novalidate>
+        <fieldset class="form-fieldset">
+          <legend data-i18n="giftType">نوع هديتك</legend>
+          <div class="type-choices" id="typeChoices">
+            <label class="type-choice"><input type="radio" name="giftType" value="thanks" checked><span>♡ <b data-i18n="thanks">شكر</b></span></label>
+            <label class="type-choice"><input type="radio" name="giftType" value="idea"><span>✦ <b data-i18n="idea">فكرة</b></span></label>
+            <label class="type-choice"><input type="radio" name="giftType" value="wish"><span>★ <b data-i18n="wish">أمنية</b></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="form-fieldset">
+          <legend data-i18n="giftColor">لون صندوق الهدية</legend>
+          <div class="color-choices" id="colorChoices" aria-label="لون صندوق الهدية"></div>
+        </fieldset>
+        <div class="form-group">
+          <label for="senderName" data-i18n="yourName">اسمك (اختياري)</label>
+          <input id="senderName" name="senderName" type="text" maxlength="40" autocomplete="name" placeholder="مثل: أم محمد" data-i18n-placeholder="namePlaceholder">
+        </div>
+        <div class="form-group">
+          <div class="form-label-row"><label for="giftMessage" data-i18n="yourMessage">رسالتك</label><small id="charCount">0 / 280</small></div>
+          <textarea id="giftMessage" name="giftMessage" rows="4" maxlength="280" minlength="4" required placeholder="اكتب كلمة شكر، أو فكرة، أو أمنية للعام القادم..." data-i18n-placeholder="messagePlaceholder"></textarea>
+          <p class="form-note" data-i18n="privacy">لخصوصية الأسر، يُفضّل عدم ذكر معلومات صحية أو أسماء الأطفال.</p>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+        </div>
+        <button type="submit" class="button button-primary full-width" id="submitBtn"><span data-i18n="submit">أضف هديتي إلى 2027</span> <span>🎁</span></button>
+      </form>
+    </section>
+  </div>
+
+  <!-- Modal: Open gift -->
+  <div class="modal-backdrop" id="giftModal" hidden>
+    <section class="dialog dialog-message" role="dialog" aria-modal="true" aria-labelledby="giftModalTitle">
+      <button type="button" class="modal-close" data-close aria-label="إغلاق">×</button>
+      <div class="opened-gift" id="openedGift" aria-hidden="true"><span>🎁</span></div>
+      <p class="message-tag" id="giftModalTag"></p>
+      <h2 id="giftModalTitle" data-i18n="giftHeading">هدية من القلب</h2>
+      <blockquote id="giftModalMessage"></blockquote>
+      <div class="gift-sender"><span data-i18n="from">من</span> <strong id="giftModalSender"></strong></div>
+    </section>
+  </div>
+
+  <!-- Modal: all gifts -->
+  <div class="modal-backdrop" id="allModal" hidden>
+    <section class="dialog dialog-list" role="dialog" aria-modal="true" aria-labelledby="allTitle">
+      <button type="button" class="modal-close" data-close aria-label="إغلاق">×</button>
+      <p class="modal-overline">✦ <span data-i18n="community">رسائل عائلة عبور</span></p>
+      <h2 id="allTitle" data-i18n="allTitle">هداياكم تزيّن عامنا</h2>
+      <div class="filter-bar" id="filterBar" aria-label="تصفية الرسائل">
+        <button class="filter-btn active" type="button" data-filter="all" data-i18n="all">الكل</button>
+        <button class="filter-btn" type="button" data-filter="thanks" data-i18n="thanks">شكر</button>
+        <button class="filter-btn" type="button" data-filter="idea" data-i18n="idea">فكرة</button>
+        <button class="filter-btn" type="button" data-filter="wish" data-i18n="wish">أمنية</button>
+      </div>
+      <div class="messages-list" id="messagesList"></div>
+    </section>
+  </div>
+
+  <!-- Modal: about -->
+  <div class="modal-backdrop" id="aboutModal" hidden>
+    <section class="dialog dialog-about" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+      <button type="button" class="modal-close" data-close aria-label="إغلاق">×</button>
+      <div class="about-symbol">✿</div>
+      <h2 id="aboutTitle" data-i18n="aboutTitle">عن مبادرة هدايا عبور 2027</h2>
+      <p data-i18n="aboutText">مع بداية سنة جديدة، نفتح مساحة لعائلة عبور من الأهالي والأخصائيين والزوار ليشاركوا كلمة شكر أو فكرة تطوير أو أمنية جميلة. تتحول كل رسالة إلى هدية تُضاف إلى الرقم 2027، لأن كل صوت منكم يترك أثرًا.</p>
+      <p class="about-note" data-i18n="aboutNote">اضغطوا على صناديق الهدايا الملوّنة لتقرؤوا رسائلها.</p>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+</body>
+</html>
